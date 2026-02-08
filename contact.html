@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Folyn Bakery | CONTACT </title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  
+  <header class="navbar">
+  <!-- Logo -->
+  <div class="logo">
+    <img src="logo without bg preview.png" alt="Folyn Bakery Logo">
+  </div>
+
+  <!-- Navigation Links -->
+  <nav class="nav-links">
+    <a href="home.html">HOME</a>
+    <a href="about.html">ABOUT US</a>
+    <a href="menu.html">MENU</a>
+    <a href="contact.html">CONTACT</a>
+  </nav>
+
+  <!-- Search -->
+  <div class="search-box">
+    <input type="text" placeholder="Search...">
+    <button>
+      
+    </button>
+  </div>
+
+  <!-- Icons -->
+  <div class="nav-icons">
+    <a href="search.html"><img src="search-outline.svg" alt="Search"></a>
+    <a href="cart.html"><img src="cart-outline.svg" alt="Cart"></a>
+  </div>
+</header>
+
+<section class="contact-section">
+  <div class="contact-watermark">Folyn Bakery</div>
+
+  <div class="contact-container">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+      <input 
+        type="text" 
+        id="name" 
+        placeholder="NAME" 
+        required
+      >
+
+      <textarea 
+        id="message" 
+        placeholder="MESSAGE" 
+        required
+      ></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+
+    <!-- BRAND + NEWSLETTER -->
+    <div class="footer-brand">
+      <h3>Folyn Bakery</h3>
+      <p>Sign up to our newsletter and enjoy special offers and updates.</p>
+
+      <form class="newsletter">
+        <input type="email" placeholder="Enter email address">
+        <button type="submit">Sign Up</button>
+      </form>
+    </div>
+
+    <!-- NEWSLETTER LINKS -->
+    <div class="footer-links">
+      <h4>Newsletter</h4>
+      <a href="#">About Us</a>
+      <a href="#">Career</a>
+      <a href="#">Reviews</a>
+      <a href="#">Privacy Policy</a>
+    </div>
+
+    <!-- CATEGORIES -->
+    <div class="footer-links">
+      <h4>Categories</h4>
+      <a href="#">About</a>
+      <a href="#">Cookies</a>
+      <a href="#">Blog</a>
+      <a href="#">Results</a>
+    </div>
+
+    <!-- LINKS -->
+    <div class="footer-links">
+      <h4>Links</h4>
+      <a href="#">Contact Us</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Site Map</a>
+      <a href="#">Cookie Policy</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 Folyn Bakery. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const message = document.getElementById("message").value.trim();
+
+  const whatsappNumber = "2349161078008"; // Nigeria format
+  const text = `Hello Folyn Bakery 👋%0A%0AName: ${name}%0AMessage: ${message}`;
+
+  const whatsappURL = `https://wa.me/${whatsappNumber}?text=${text}`;
+  window.open(whatsappURL, "_blank");
+});
+
+</script>
+
+</body>
+</html>
